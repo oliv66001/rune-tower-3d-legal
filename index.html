@@ -10,6 +10,9 @@
     body { margin: 0; background: #090b16; color: #edf3ff; line-height: 1.65; }
     main { width: min(760px, calc(100% - 40px)); margin: 0 auto; padding: 72px 0; }
     section { background: #121629; border: 1px solid #293052; border-radius: 20px; padding: 32px; box-shadow: 0 18px 60px #0008; }
+    .brand { margin-bottom: 28px; padding-bottom: 20px; border-bottom: 1px solid #293052; }
+    .brand-name { color: #9cecff; font-size: 1.25rem; font-weight: 850; letter-spacing: .04em; }
+    .brand-meta { color: #8993ad; font-size: .9rem; }
     h1 { margin-top: 0; color: #9cecff; font-size: clamp(2rem, 7vw, 3.5rem); line-height: 1.1; }
     p { color: #c8d1e8; }
     nav { display: grid; gap: 14px; margin-top: 28px; }
@@ -21,7 +24,11 @@
 <body>
   <main>
     <section>
-      <h1>Rune Tower 3D</h1>
+      <header class="brand">
+        <div class="brand-name">Rune Tower 3D</div>
+        <div class="brand-meta">Site officiel de Développement Solution</div>
+      </header>
+      <h1>Informations légales</h1>
       <p>Pages légales officielles du jeu mobile développé par <strong>Développement Solution</strong>.</p>
       <nav aria-label="Pages légales">
         <a href="privacy-policy.html">Politique de confidentialité</a>
